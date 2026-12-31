@@ -10,10 +10,10 @@ export const WORK = [
     title: 'Bnos Esther Malka',
     kind: 'Momentum Pack series',
     videos: [
+      {id: 'OgaUezL4uqE', label: 'Campaign video'},
       {id: '9HkHT-DZgD8', label: 'We’re live!'},
       {id: 'p14AHsgB9rk', label: '50% there!'},
       {id: 'BXp8htzYcPY', label: 'We did it!'},
-      {id: 'OgaUezL4uqE', label: 'Campaign video'},
     ],
   },
   {id: 'T8xA5fHuLlU', title: 'Agudah: Go Vote', kind: 'AI realistic characters', vertical: true},
