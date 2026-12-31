@@ -5,6 +5,17 @@
 // label. No "1 of 4" numbering: a client may not have ordered all four (Orlando Torah Academy made 2).
 export const WORK = [
   {id: 'K2B9m_QTuGA', title: 'AllFit', kind: '3D animated characters'},
+  {
+    series: true,
+    title: 'Bnos Esther Malka',
+    kind: 'Momentum Pack series',
+    videos: [
+      {id: 'OgaUezL4uqE', label: 'Campaign video'},
+      {id: '9HkHT-DZgD8', label: 'We’re live!'},
+      {id: 'p14AHsgB9rk', label: '50% there!'},
+      {id: 'BXp8htzYcPY', label: 'We did it!'},
+    ],
+  },
   {id: 'T8xA5fHuLlU', title: 'Agudah: Go Vote', kind: 'AI realistic characters', vertical: true},
   {
     series: true,
